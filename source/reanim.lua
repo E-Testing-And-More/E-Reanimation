@@ -1629,7 +1629,7 @@ end
 		}
 		local updateFooter = intro.Footer({
 			Util = Util, Parent = CracktroFrame, Artwork = artwork, Title = CracktroFrameText,
-			Credit = "Made by STEVETHEREALONE :3", Discord = "Discord: discord.gg/NASNUKRBVM",
+			Credit = "Made by E God/E Fred :3", Discord = "GITHUB: https://tinyurl.com/E-Reanim",
 			Color = UITextColor.Value, Quotes = quotes,
 		})
 
@@ -1863,87 +1863,159 @@ end
 		-- nice ascii art steve
 		local AsciiTextarts = {
 			{
-				"  ____ ___.__    .__    .__    .__    .__    .__      ",
-				" |    |   \\  |__ |  |__ |  |__ |  |__ |  |__ |  |__   ",
-				" |    |   /  |  \\|  |  \\|  |  \\|  |  \\|  |  \\|  |  \\  ",
-				" |    |  /|   Y  \\   Y  \\   Y  \\   Y  \\   Y  \\   Y  \\ ",
-				" |______/ |___|  /___|  /___|  /___|  /___|  /___|  / ",
-				"               \\/     \\/     \\/     \\/     \\/     \\/  ",
+				"___________ _____________________   _____    _______  .___   _____",
+				"\\_   _____/ \\______   \\_   _____/  /  _  \\   \\      \\ |   | /     \\",
+				" |    __)_   |       _/|    __)_  /  /_\\  \\  /   |   \\|   |/  \\ /  \\",
+				" |        \\  |    |   \\|        \\/    |    \\/    |    \\   /    Y    \\",
+				"/_______  /  |____|_  /_______  /\\____|__  /\\____|__  /___\\____|__  /",
+				"        \\/          \\/        \\/         \\/         \\/            \\/",
 			},
 			{
-				"  _   _ _     _     _     _     _     _      ",
-				" | | | | |   | |   | |   | |   | |   | |     ",
-				" | | | | |__ | |__ | |__ | |__ | |__ | |__   ",
-				" | | | | '_ \\| '_ \\| '_ \\| '_ \\| '_ \\| '_ \\  ",
-				" | |_| | | | | | | | | | | | | | | | | | | | ",
-				"  \\___/|_| |_|_| |_|_| |_|_| |_|_| |_|_| |_| ",
+				" _____  ______ _____  ___   _   _ ________  ___",
+				"|  ___| | ___ \\  ___|/ _ \\ | \\ | |_   _|  \\/  |",
+				"| |__   | |_/ / |__ / /_\\ \\|  \\| | | | | .  . |",
+				"|  __|  |    /|  __||  _  || . ` | | | | |\\/| |",
+				"| |___  | |\\ \\| |___| | | || |\\  |_| |_| |  | |",
+				"\\____/  \\_| \\_\\____/\\_| |_/\\_| \\_/\\___/\\_|  |_/",
 			},
 			{
-				"     (   ( /(  ( /(  ( /(  ( /(  ( /(  ( /(  ",
-				"     )\\  )\\()) )\\()) )\\()) )\\()) )\\()) )\\()) ",
-				"  _ ((_)((_)\\ ((_)\\ ((_)\\ ((_)\\ ((_)\\ ((_)\\  ",
-				" | | | || |(_)| |(_)| |(_)| |(_)| |(_)| |(_) ",
-				" | |_| || ' \\ | ' \\ | ' \\ | ' \\ | ' \\ | ' \\  ",
-				"  \\___/ |_||_||_||_||_||_||_||_||_||_||_||_| ",
+				"       (                    )  (       *",
+				"       )\\ )       (      ( /(  )\\ )  (  `",
+				" (    (()/( (     )\\     )\\())(()/(  )\\))(",
+				" )\\    /(_)))\\ ((((_)(  ((_)\\  /(_))((_)()\\",
+				"((_)  (_)) ((_) )\\ _ )\\  _((_)(_))  (_()((_)",
+				"| __| | _ \\| __|(_)_\\(_)| \\| ||_ _| |  \\/  |",
+				"| _|  |   /| _|  / _ \\  | .` | | |  | |\\/| |",
+				"|___| |_|_\\|___|/_/ \\_\\ |_|\\_||___| |_|  |_|",
 			},
 			{
-				" db    db db      db      db      db      db      db      ",
-				" 88    88 88      88      88      88      88      88      ",
-				" 88    88 888888. 888888. 888888. 888888. 888888. 888888. ",
-				" 88    88 88   88 88   88 88   88 88   88 88   88 88   88 ",
-				" 88.  .88 88   88 88   88 88   88 88   88 88   88 88   88 ",
-				"  Y8888P  YP   YP YP   YP YP   YP YP   YP YP   YP YP   YP ",
+				"d88888b   d8888b. d88888b  .d8b.  d8b   db d888888b .88b  d88.",
+				"88'       88  `8D 88'     d8' `8b 888o  88   `88'   88'YbdP`88",
+				"88ooooo   88oobY' 88ooooo 88ooo88 88V8o 88    88    88  88  88",
+				"88~~~~~   88`8b   88~~~~~ 88~~~88 88 V8o88    88    88  88  88",
+				"88.       88 `88. 88.     88   88 88  V888   .88.   88  88  88",
+				"Y88888P   88   YD Y88888P YP   YP VP   V8P Y888888P YP  YP  YP",
 			},
 			{
-				" Un    iv er      sa      lH      ie      ra      rc      ",
-				" hi    ca l6      Re      an      im      at      eB      ",
-				" yS    TE VETHERE ALONEUn iversal Hierarc hical6R eanimat ",
-				" eB    yS TE   VE TH   ER EA   LO NE   Un iv   er sa   lH ",
-				" ier  arc ic   al 6R   ea ni   ma te   By ST   EV ET   HE ",
-				"  REALON  EU   ni ve   rs al   Hi er   ar ch   ic al   6R ",
+				"    ______   ____  _________    _   ________  ___",
+				"   / ____/  / __ \\/ ____/   |  / | / /  _/  |/  /",
+				"  / __/    / /_/ / __/ / /| | /  |/ // // /|_/ /",
+				" / /___   / _, _/ /___/ ___ |/ /|  // // /  / /",
+				"/_____/  /_/ |_/_____/_/  |_/_/ |_/___/_/  /_/",
+			},
+			{
+				" ______   _____  ______          _   _ _____ __  __",
+				"|  ____| |  __ \\|  ____|   /\\   | \\ | |_   _|  \\/  |",
+				"| |__    | |__) | |__     /  \\  |  \\| | | | | \\  / |",
+				"|  __|   |  _  /|  __|   / /\\ \\ | . ` | | | | |\\/| |",
+				"| |____  | | \\ \\| |____ / ____ \\| |\\  |_| |_| |  | |",
+				"|______| |_|  \\_\\______/_/    \\_\\_| \\_|_____|_|  |_|",
+			},
+			{
+				" ___   ___ ___   _   _  _ ___ __  __",
+				"| __| | _ \\ __| /_\\ | \\| |_ _|  \\/  |",
+				"| _|  |   / _| / _ \\| .` || || |\\/| |",
+				"|___| |_|_\\___/_/ \\_\\_|\\_|___|_|  |_|",
+			},
+			{
+				" _______    .______       _______     ___      .__   __.  __  .___  ___.",
+				"|   ____|   |   _  \\     |   ____|   /   \\     |  \\ |  | |  | |   \\/   |",
+				"|  |__      |  |_)  |    |  |__     /  ^  \\    |   \\|  | |  | |  \\  /  |",
+				"|   __|     |      /     |   __|   /  /_\\  \\   |  . `  | |  | |  |\\/|  |",
+				"|  |____    |  |\\  \\----.|  |____ /  _____  \\  |  |\\   | |  | |  |  |  |",
+				"|_______|   | _| `._____||_______/__/     \\__\\ |__| \\__| |__| |__|  |__|",
+			},
+			{
+				" ********   *******   ********     **     ****     ** ** ****     ****",
+				"/**/////   /**////** /**/////     ****   /**/**   /**/**/**/**   **/**",
+				"/**        /**   /** /**         **//**  /**//**  /**/**/**//** ** /**",
+				"/*******   /*******  /*******   **  //** /** //** /**/**/** //***  /**",
+				"/**////    /**///**  /**////   **********/**  //**/**/**/**  //*   /**",
+				"/**        /**  //** /**      /**//////**/**   //****/**/**   /    /**",
+				"/********  /**   //**/********/**     /**/**    //***/**/**        /**",
+				"////////   //     // //////// //      // //      /// // //         //",
+			},
+			{
+				" ____        ____    ____    ______  __  __  ______",
+				"/\\  _`\\     /\\  _`\\ /\\  _`\\ /\\  _  \\/\\ \\/\\ \\/\\__  _\\   /'\\_/`\\",
+				"\\ \\ \\L\\_\\   \\ \\ \\L\\ \\ \\ \\L\\_\\ \\ \\L\\ \\ \\ `\\\\ \\/_/\\ \\/  /\\      \\",
+				" \\ \\  _\\L    \\ \\ ,  /\\ \\  _\\L\\ \\  __ \\ \\ , ` \\ \\ \\ \\  \\ \\ \\__\\ \\",
+				"  \\ \\ \\L\\ \\   \\ \\ \\\\ \\\\ \\ \\L\\ \\ \\ \\/\\ \\ \\ \\`\\ \\ \\_\\ \\__\\ \\ \\_/\\ \\",
+				"   \\ \\____/    \\ \\_\\ \\_\\ \\____/\\ \\_\\ \\_\\ \\_\\ \\_\\/\\_____\\\\ \\_\\\\ \\_\\",
+				"    \\/___/      \\/_/\\/ /\\/___/  \\/_/\\/_/\\/_/\\/_/\\/_____/ \\/_/ \\/_/",
+			},
+			{
+				"XXXXXXX XXXXXX  XXXXXXX  XXXXX  XXX    XX XX XXX    XXX",
+				"XX      XX   XX XX      XX   XX XXXX   XX XX XXXX  XXXX",
+				"XXXXX   XXXXXX  XXXXX   XXXXXXX XX XX  XX XX XX XXXX XX",
+				"XX      XX   XX XX      XX   XX XX  XX XX XX XX  XX  XX",
+				"XXXXXXX XX   XX XXXXXXX XX   XX XX   XXXX XX XX      XX",
+			},
+			{
+				"+-[ E REANIM ]-----------------------------------+",
+				"|  Remastered by E God/E Fred                    |",
+				"|  Universal Hierarchical 6 Reanimate            |",
+				"|  V1.0.0 REM                                    |",
+				"|  GITHUB: https://tinyurl.com/E-Reanim          |",
+				"+------------------------------------------------+",
+			},
+			{
+				" *  *  *   E  R E A N I M   *  *  * ",
+				"    V1.0.0 REM  ::  E God/E Fred    ",
+				"    GITHUB: https://tinyurl.com/E-Reanim",
+				" *  *  *  universal hierarchical 6 reanimate  *  *  *",
+			},
+			{
+				"  +--------------------------------------------+  ",
+				"  |  E REANIM TERMINAL  //  READY              |  ",
+				"  |  > reanimate.exe --universal --hierarchical|  ",
+				"  |    loaded 6 limbs ... ok                   |  ",
+				"  |    remastered by E God/E Fred              |  ",
+				"  |    github: https://tinyurl.com/E-Reanim    |  ",
+				"  +--------------------------------------------+  ",
 			},
 			{
 				"animatio'   .jQQQ|;;;;;;;;;;;;;|QQWp,   'tionanim",
 				"ationan'   .JTTVV|;;;;;;;;;;;;;|VVVVm>   'nimatio",
 				"nanima'   _mQc;~~|.............|~~+jQmc   'ionani",
 				"matio'   _QQQQg, |             |  jQQQQc.  'imati",
-				"onan'   <QQQQQQm;|   Uhhhhhh   |.wQQQQWQa,  'onan",
+				"onan'   <QQQQQQm;|  E Reanim   |.wQQQQWQa,  'onan",
 				"ima'   jWQQQQQQQQ|             |mQQQQQQQQg,  'mat",
 			},
 			{
 				"fore! It is really great! Good product! Feel alive, NO",
 				"st part^ '' '  \"\"*E! (excluding taxes and the bills) N",
-				"r seu- . Uhhhhhh .-|u ihis! It has become something ne",
+				"r seu- . E Reanim .-|u ihis! It has become something ne",
 				"rse! We ,... . ,.-rs of yellow-orange shiny triangles.",
 				"ns at a really stable framerate, so optimised it handl",
 				"ow, BUY OUR PRODUCT FOR FREE! We know you like it! We ",
 			},
-			{ -- omg hi steveee-
+			{
 				"....... gmWWWQQQQQQPg ..............................",
 				":;:;:; qm#WWNWQQWQWWmp ;:;:;:.                  .;:;",
 				"!!?!!?.WX##: W#W :###W.?!!?:.  hi im steve!      .:!",
-				"lilili:ZSXS: XSX :X##Z:ilil!. welcome to Uhhhhhh .!i",
+				"lilili:ZSXS: XSX :X##Z:ilil!. welcome to E Reanim .!i",
 				"EEEEEE:YLkk2S2SXSXSXZP:EEEEEi:                  :iEE",
 				"%%%%%%%;vnvkkkk2S2vnv;%%%%%%%%%oooooooooooooooo%%%%%",
 			},
 			{
-				"  Get Uhhhhhh today! Feel the difference!       ",
+				"  Get E Reanim today! Feel the difference!      ",
 				"           (-_-)         EPIC!    (^~^)   .vv=E ",
 				"       ()-(:::::)-()         .()-(:::::)-()'    ",
 				"LAME!  || |.....| ||      3=^^'  /...../        ",
 				"       YP |     | YP            (     )   COOL! ",
-				"      Without Uhhhhhh   vs.   With Uhhhhhh      ",
+				"      Without E Reanim   vs.   With E Reanim    ",
 			},
 			{
 				"55 68 68 68 68 68 68 55 68 68 68 68 68 68",
 				"68 68 68 68 68 68 55 68 68 68 68 68 68 55",
 				"68 68 68 68 68 55 68 68 68 68 68 68 55 68",
-				"68 68 68 68 Uhhhhhh  68 68 68 68 55 68 68",
+				"68 68 68 68 E Reanim 68 68 68 68 55 68 68",
 				"68 68 68 55 68 68 68 68 68 68 55 68 68 68",
 				"68 68 55 68 68 68 68 68 68 55 68 68 68 68",
 			},
 			{
-				"  Uhhhhhh          ",
+				"  E Reanim         ",
 				"  01010101         ",
 				"   01101000        ",
 				"    01101000       ",
@@ -1951,20 +2023,20 @@ end
 				"      01101000     ",
 				"       01101000    ",
 				"        01101000   ",
-				"         Uhhhhhh   ",
+				"         E Reanim  ",
 			},
 			{
-				"+-[ Uhhhhhh Reanimate ]-----------------[#]-+",
+				"+-[ E Reanim Reanimate ]---------------[#]-+",
 				"|    ___                                    |",
 				"|   / o \\   Hello, world! Programmed to     |",
 				"|   \\ l /   work and not to feel.           |",
-				'|    """                                    |',
+				"|    \"\"\"                                    |",
 				"+-------------------------------------------+",
 			},
 			{
 				"       cIyyyyyyF0\\ `TFyyyyyyq8_                 ",
 				"           i+`}0v       V!'xD~                  ",
-				"           &x~[.        W|11   --Uhhhhhh--      ",
+				"           &x~[.        W|11   --E Reanim--     ",
 				"          ~W,          }D                       ",
 				"        <d$-         tg3`                       ",
 				"   \".''   ......             '.      \"`   ;     ",
@@ -1973,8 +2045,8 @@ end
 				"    ~1}`  `}\\    ;*111*; ^[; .^    +\\    `x     ",
 			},
 			{
-				"  local oldsec = 0          .-+=* Uhhhhhh *=+-. ",
-				"  while i < #keyframes do     (code-ception!)   ",
+				"  local oldsec = 0         .-+=* E Reanim *=+-. ",
+				"  while i < #keyframes do     (code-ception!)  ",
 				"      local k = keyframes[i]                    ",
 				"      local sec = k.Time // self._optimiser     ",
 				"      while oldsec < sec do                     ",
@@ -1984,7 +2056,7 @@ end
 				"er failed to process http://assetgame.roblox.com/as",
 				"er failed to process http://assetgame.roblox.com/as",
 				"--------------------------------------------       ",
-				"so, Uhhhhhh...                                     ",
+				"so, E Reanim...                                    ",
 				"--------------------------------------------       ",
 				"er failed to process http://assetgame.roblox.com/as",
 				"er failed to process http://assetgame.roblox.com/as",
@@ -1993,18 +2065,18 @@ end
 			{
 				"usage: clone this repo and change the token and the",
 				"(unless you like chaos) also make sure you have all",
-				"the dev portal cuz Uhhhhhh.                        ",
+				"the dev portal cuz E Reanim.                       ",
 				"                                                   ",
 				"\"it's not fast it's shit\"                          ",
 				"Believe me friend, its fuckingly fast, you don't ev",
 			},
 			{
-				"Uhhhhhh  https://discord.gg/NASNUKRBVM  Uhhhhhh",
-				"Uhhhhhh Uhhhhhh Uhhhhhh Uhhhhhh STEVETHEREALONE",
-				"Uhhhhhh Uhhhhhh Uhhhhhh STEVETHEREALONE Uhhhhhh",
-				"Uhhhhhh Uhhhhhh STEVETHEREALONE Uhhhhhh Uhhhhhh",
-				"Uhhhhhh STEVETHEREALONE Uhhhhhh Uhhhhhh Uhhhhhh",
-				"STEVETHEREALONE Uhhhhhh Uhhhhhh Uhhhhhh Uhhhhhh",
+				"E Reanim  GITHUB: https://tinyurl.com/E-Reanim  E Reanim",
+				"E Reanim E Reanim E Reanim E Reanim E God/E Fred",
+				"E Reanim E Reanim E Reanim E God/E Fred E Reanim",
+				"E Reanim E Reanim E God/E Fred E Reanim E Reanim",
+				"E Reanim E God/E Fred E Reanim E Reanim E Reanim",
+				"E God/E Fred E Reanim E Reanim E Reanim E Reanim",
 			},
 		}
 		AsciiText.Text = table.concat(AsciiTextarts[math.random(1, #AsciiTextarts)], "\n")
@@ -2750,6 +2822,98 @@ end
 	})
 	StartupPace()
 	Steve110.Seed("main/reanimation/reanimate", Reanimate)
+
+	-- Netless modes live at startup scope so the UI and every reanimator see them
+	-- even before the Hats reanimator has ever been started.
+	-- Netless modes (ported from Nooby): 1 = Original, 2 = Patchma's Style, 3 = Nooby's smoothed/adaptive.
+	Reanimate.NetlessModeNames = {"Original Netless", "Patchma's Style Netless", "Nooby's Netless"}
+	local NooNetlessState = setmetatable({}, {__mode = "k"})
+	local function NooNetlessGet(handle, claimtime)
+		local st = NooNetlessState[handle]
+		if not st then
+			st = {claim = claimtime, vx = 0, vz = 0, vy = 0, vt = 0, pt = -math.huge, settled = nil}
+			NooNetlessState[handle] = st
+		elseif st.claim ~= claimtime then
+			st.claim = claimtime
+			st.vx, st.vz, st.vy, st.vt, st.settled = 0, 0, 0, 0, nil
+		end
+		return st
+	end
+	function Reanimate.SetNetlessMode(mode)
+		local id = type(mode) == "number" and math.clamp(math.floor(mode), 1, 3) or table.find(Reanimate.NetlessModeNames, mode) or 3
+		Reanimate.NetlessModeId = id
+		Reanimate.NetlessMode = Reanimate.NetlessModeNames[id]
+		Reanimate.UsePatchmaLikeNetless = id == 2
+		SaveData.NetlessMode = Reanimate.NetlessMode
+		SaveData.UsePatchmaLikeNetless = id == 2
+		table.clear(NooNetlessState)
+	end
+	function Reanimate.NetlessVelocityFor(handle, vel, tvel, netless, dt, timing, claimtime)
+		local id = Reanimate.NetlessModeId
+		if id == 3 then
+			local st = NooNetlessGet(handle, claimtime)
+			local sdt = dt < 1 / 240 and 1 / 240 or (dt > 1 / 30 and 1 / 30 or dt)
+			if timing - st.vt > 0.25 then
+				st.vx, st.vz, st.vy = 0, 0, 0
+			end
+			st.vt = timing
+			local gx, gz = vel.X, vel.Z
+			local tx, tz = tvel.X, tvel.Z
+			if tx * tx + tz * tz > 0.0001 then
+				gx = gx * 0.4 + tx * 0.6
+				gz = gz * 0.4 + tz * 0.6
+			end
+			local g2 = gx * gx + gz * gz
+			if g2 ~= g2 then
+				gx, gz, g2 = 0, 0, 0
+			elseif g2 > netless * netless then
+				local k = netless / math.sqrt(g2)
+				gx, gz, g2 = gx * k, gz * k, netless * netless
+			end
+			local ex, ez = gx - st.vx, gz - st.vz
+			local tau = 0.14 / (1 + math.sqrt(ex * ex + ez * ez) / 5)
+			if tau < 0.02 then tau = 0.02 end
+			local alpha = 1 - math.exp(-sdt / tau)
+			local sx, sz = ex * alpha, ez * alpha
+			local sm = math.sqrt(sx * sx + sz * sz)
+			if sm > 0 then
+				local lim = ((sx * st.vx + sz * st.vz) >= 0 and 700 or 1100) * sdt
+				if sm > lim then
+					local k = lim / sm
+					sx, sz = sx * k, sz * k
+				end
+			end
+			local vx, vz = st.vx + sx, st.vz + sz
+			if g2 < 0.0144 and vx * vx + vz * vz < 0.0625 then
+				vx, vz = 0, 0
+			end
+			st.vx, st.vz = vx, vz
+			local gy = vel.Y
+			if gy ~= gy or gy < 0 then gy = 0 end
+			local cap = netless * 0.35
+			if gy > cap then gy = cap end
+			local sy = (gy - st.vy) * (1 - math.exp(-sdt / 0.09))
+			local ly = 500 * sdt
+			if sy > ly then sy = ly elseif sy < -ly then sy = -ly end
+			st.vy += sy
+			return Vector3.new(vx, netless + st.vy, vz)
+		elseif id == 2 then
+			vel = tvel
+			vel *= Vector3.new(1, 0, 1)
+			if vel.Magnitude > netless then
+				vel = vel.Unit * netless
+			end
+			return Vector3.new(vel.X * 10, netless, vel.Z * 10)
+		end
+		vel += tvel
+		vel *= Vector3.new(1, 0, 1)
+		if vel.Magnitude > netless then
+			vel = vel.Unit * netless
+		end
+		return Vector3.new(vel.X, math.max(vel.Y, netless), vel.Z)
+	end
+	Reanimate.SetNetlessMode(SaveData.NetlessMode)
+
 
 
 	StartupPace()
@@ -4499,94 +4663,6 @@ end
 			IsRespawning = true
 		end
 
-		-- Netless modes (ported from Nooby): 1 = Original, 2 = Patchma's Style, 3 = Nooby's smoothed/adaptive.
-		Reanimate.NetlessModeNames = {"Original Netless", "Patchma's Style Netless", "Nooby's Netless"}
-		local NooNetlessState = setmetatable({}, {__mode = "k"})
-		local function NooNetlessGet(handle, claimtime)
-			local st = NooNetlessState[handle]
-			if not st then
-				st = {claim = claimtime, vx = 0, vz = 0, vy = 0, vt = 0, pt = -math.huge, settled = nil}
-				NooNetlessState[handle] = st
-			elseif st.claim ~= claimtime then
-				st.claim = claimtime
-				st.vx, st.vz, st.vy, st.vt, st.settled = 0, 0, 0, 0, nil
-			end
-			return st
-		end
-		function Reanimate.SetNetlessMode(mode)
-			local id = type(mode) == "number" and math.clamp(math.floor(mode), 1, 3) or table.find(Reanimate.NetlessModeNames, mode) or 3
-			Reanimate.NetlessModeId = id
-			Reanimate.NetlessMode = Reanimate.NetlessModeNames[id]
-			Reanimate.UsePatchmaLikeNetless = id == 2
-			SaveData.NetlessMode = Reanimate.NetlessMode
-			SaveData.UsePatchmaLikeNetless = id == 2
-			table.clear(NooNetlessState)
-		end
-		function Reanimate.NetlessVelocityFor(handle, vel, tvel, netless, dt, timing, claimtime)
-			local id = Reanimate.NetlessModeId
-			if id == 3 then
-				local st = NooNetlessGet(handle, claimtime)
-				local sdt = dt < 1 / 240 and 1 / 240 or (dt > 1 / 30 and 1 / 30 or dt)
-				if timing - st.vt > 0.25 then
-					st.vx, st.vz, st.vy = 0, 0, 0
-				end
-				st.vt = timing
-				local gx, gz = vel.X, vel.Z
-				local tx, tz = tvel.X, tvel.Z
-				if tx * tx + tz * tz > 0.0001 then
-					gx = gx * 0.4 + tx * 0.6
-					gz = gz * 0.4 + tz * 0.6
-				end
-				local g2 = gx * gx + gz * gz
-				if g2 ~= g2 then
-					gx, gz, g2 = 0, 0, 0
-				elseif g2 > netless * netless then
-					local k = netless / math.sqrt(g2)
-					gx, gz, g2 = gx * k, gz * k, netless * netless
-				end
-				local ex, ez = gx - st.vx, gz - st.vz
-				local tau = 0.14 / (1 + math.sqrt(ex * ex + ez * ez) / 5)
-				if tau < 0.02 then tau = 0.02 end
-				local alpha = 1 - math.exp(-sdt / tau)
-				local sx, sz = ex * alpha, ez * alpha
-				local sm = math.sqrt(sx * sx + sz * sz)
-				if sm > 0 then
-					local lim = ((sx * st.vx + sz * st.vz) >= 0 and 700 or 1100) * sdt
-					if sm > lim then
-						local k = lim / sm
-						sx, sz = sx * k, sz * k
-					end
-				end
-				local vx, vz = st.vx + sx, st.vz + sz
-				if g2 < 0.0144 and vx * vx + vz * vz < 0.0625 then
-					vx, vz = 0, 0
-				end
-				st.vx, st.vz = vx, vz
-				local gy = vel.Y
-				if gy ~= gy or gy < 0 then gy = 0 end
-				local cap = netless * 0.35
-				if gy > cap then gy = cap end
-				local sy = (gy - st.vy) * (1 - math.exp(-sdt / 0.09))
-				local ly = 500 * sdt
-				if sy > ly then sy = ly elseif sy < -ly then sy = -ly end
-				st.vy += sy
-				return Vector3.new(vx, netless + st.vy, vz)
-			elseif id == 2 then
-				vel = tvel
-				vel *= Vector3.new(1, 0, 1)
-				if vel.Magnitude > netless then
-					vel = vel.Unit * netless
-				end
-				return Vector3.new(vel.X * 10, netless, vel.Z * 10)
-			end
-			vel += tvel
-			vel *= Vector3.new(1, 0, 1)
-			if vel.Magnitude > netless then
-				vel = vel.Unit * netless
-			end
-			return Vector3.new(vel.X, math.max(vel.Y, netless), vel.Z)
-		end
-		Reanimate.SetNetlessMode(SaveData.NetlessMode)
 
 		-- Credits to MyWorld for helping with netless
 		local function SetUACFrameNetless(handle, dt, newcf, tvel, fling, spin)
@@ -14469,12 +14545,12 @@ return {
 	end
 	StartupPace()
 	local UhhhhhhFirea = {
-		"XX    XX XX      XX      XX      XX      XX      XX     ",
-		"XX    XX XX      XX      XX      XX      XX      XX     ",
-		"XX    XX XXXXXX  XXXXXX  XXXXXX  XXXXXX  XXXXXX  XXXXXX ",
-		"XX    XX XX   XX XX   XX XX   XX XX   XX XX   XX XX   XX",
-		"XXX  XXX XX   XX XX   XX XX   XX XX   XX XX   XX XX   XX",
-		" XXXXXX  XX   XX XX   XX XX   XX XX   XX XX   XX XX   XX",
+		"XXXXXX    XXXXX  XXXXXX  XXXX  XX   XX XXXXXX XX   XX",
+		"XX        XX  XX XX     XX  XX XXX  XX   XX   XXX XXX",
+		"XX        XX  XX XX     XX  XX XX X XX   XX   XX X XX",
+		"XXXXX     XXXXX  XXXXX  XXXXXX XX X XX   XX   XX   XX",
+		"XX        XX  XX XX     XX  XX XX  XXX   XX   XX   XX",
+		"XXXXXX    XX  XX XXXXXX XX  XX XX   XX XXXXXX XX   XX",
 	}
 	StartupPace()
 	local UhhhhhhFirex = #UhhhhhhFirea[1]
@@ -65032,6 +65108,7 @@ factories["main/prefabs"] = function(...)
 	-- Cached layout values: assigning the same UDim2 every render frame still costs a
 	-- property write and a layout invalidation. The cache mirrors the values last written.
 	local uiClipVisible, uiContentW, uiContentH, uiSidebarW, uiSidebarH, uiSidebarVisible
+	local uiNotifyShown = false
 	BindToRenderStep(function(_, dt)
 	local t = os.clock()
 	local MainSizeYOffset = Main.Size.Y.Offset
@@ -65077,7 +65154,7 @@ factories["main/prefabs"] = function(...)
 	uinotif.Animation = math.min(1, uinotif.Animation + dt * 2)
 	end
 	if uinotif.Animation < 1 then
-	UINotifyFrame.Visible = true
+	if not uiNotifyShown then uiNotifyShown = true UINotifyFrame.Visible = true end
 	local notifyScreen = Util.GetScreenSize()
 	local notifyWidth = math.max(1, math.min(440, notifyScreen.X - 20))
 	local notifyLimit = math.max(1, notifyScreen.Y - 8)
@@ -65121,7 +65198,7 @@ factories["main/prefabs"] = function(...)
 	ProgressBot.BackgroundColor3 = c
 	NotifyText.Text = uinotif.Text
 	else
-	UINotifyFrame.Visible = false
+	if uiNotifyShown then uiNotifyShown = false UINotifyFrame.Visible = false end
 	end
 	end, Main, true)
 
@@ -79928,6 +80005,7 @@ factories["main/roserika_sunset"] = function(...)
 		halo.Parent = sky
 		local sunScale, haloScale = Util.Instance("UIScale", sun), Util.Instance("UIScale", halo)
 		local bars, reflections, history = {}, {}, {}
+		local barHeights, lineWidths = {}, {}
 		for i = 1, 36 do
 			local bar = Util.Instance("Frame", sky)
 			bar.AnchorPoint = Vector2.new(0, 1)
@@ -79967,6 +80045,7 @@ factories["main/roserika_sunset"] = function(...)
 			if not context.GetAudio and title.Text~=fallbackName then title.Text=fallbackName end
 		end
 		local elapsed, lastMusic, envelope, reference = 0, nil, 0, 0
+		local sunApplied, haloApplied = 1, 1
 		local lastRaw, lastLevel, lastUnits = 0, 0, "loudness"
 		context.Render(function(_, dt)
 			if Util.IsGuiVisible and not Util.IsGuiVisible(demo) then return end
@@ -80003,19 +80082,32 @@ factories["main/roserika_sunset"] = function(...)
 			local response=loudness>envelope and .04 or .18
 			envelope+=(loudness-envelope)*(1-math.exp(-step/response))
 			if envelope<.001 then envelope=0 end
-			sunScale.Scale = 1 + envelope * .25
-			haloScale.Scale = sunScale.Scale + (haloScale.Scale - sunScale.Scale) * math.exp(-8 * step)
+			local sunNext = math.floor((1 + envelope * .25) * 500 + 0.5) / 500
+			if sunNext ~= sunApplied then sunApplied = sunNext sunScale.Scale = sunNext end
+			haloScale.Scale = sunNext + (haloScale.Scale - sunNext) * math.exp(-8 * step)
+			local haloNext = math.floor(haloScale.Scale * 500 + 0.5) / 500
+			if haloNext ~= haloApplied then haloApplied = haloNext haloScale.Scale = haloNext end
 				for i = 1, #history - 1 do history[i] = history[i + 1] end
 				history[#history]=loudness
 				local height=math.max(0,sky.AbsoluteSize.Y)
 				local floor=math.min(2,height)
 				local range=math.max(0,height*.84-floor)
-				for i,bar in ipairs(bars)do bar.Size=UDim2.new(1/36,-1,0,floor+history[i]*range)end
+				for i, bar in ipairs(bars) do
+					local heightNext = math.floor((floor + history[i] * range) * 2 + 0.5) / 2
+					if barHeights[i] ~= heightNext then
+						barHeights[i] = heightNext
+						bar.Size = UDim2.new(1/36, -1, 0, heightNext)
+					end
+				end
 				for i, line in ipairs(reflections) do
 					local wave = 0.55 + 0.45 * math.sin(elapsed * (1 + i / 60) + i * 1.618)
-					line.Size = UDim2.new((1 - i / 60) * 0.5 * wave, 0, 0, 1)
+					local widthNext = math.floor((1 - i / 60) * 0.5 * wave * 200 + 0.5) / 200
+					if lineWidths[i] ~= widthNext then
+						lineWidths[i] = widthNext
+						line.Size = UDim2.new((1 - i / 60) * 0.5 * wave, 0, 0, 1)
+					end
 				end
-		end, demo, false, nil, true)
+		end, demo, false, nil, false)
 		return demo, setMusicName, function()
 			return {Raw=lastRaw,Units=lastUnits,Reference=reference,Normalized=lastLevel,
 				Envelope=envelope,BarHeight=bars[#bars].Size.Y.Offset,Title=title.Text}
@@ -80060,7 +80152,7 @@ factories["main/runtime_performance"] = function(...)
 		function api.SetMode(mode)
 			assert(table.find(modes,mode),"unknown UI performance mode")
 			settings.UI=mode api.Slow,api.Good=0,0
-			api.Rate=mode=="Low End"and 30 or mode=="Full"and math.huge or 60
+			api.Rate=mode=="Low End"and 30 or 60
 		end
 		-- Use the effective budget, including Automatic's sustained-frame decision.
 		-- This only controls decoration; pose, camera and physics keep their clocks.
@@ -88182,7 +88274,6 @@ factories["main/theme"] = function(...)
 	LU_NATIVE_COMPILE = true
 
 	local Util = Modules.Require("main/util")
-	local Signal = Modules.Require("main/signal")
 	local BindToRenderStep = Modules.Require("main/render")
 	local Theme = {}
 
@@ -88208,16 +88299,34 @@ factories["main/theme"] = function(...)
 	function Theme.OnChanged(attrname, callback)
 	local last = CurrentStyle:GetAttribute(attrname)
 	callback(last)
-	local sig = _EventHandlers[attrname]
-	if not sig then
-	sig = Signal()
-	_EventHandlers[attrname] = sig
+	local handlers = _EventHandlers[attrname]
+	if not handlers then
+	handlers = {Listeners = {}}
+	_EventHandlers[attrname] = handlers
 	CurrentStyle:GetAttributeChangedSignal(attrname):Connect(function()
 	local now = CurrentStyle:GetAttribute(attrname)
-	if last ~= now then last = now sig:Fire(last) end
+	if last ~= now then
+	last = now
+	local listeners = handlers.Listeners
+	for i = 1, #listeners do
+	local listener = listeners[i]
+	if listener.Callback then pcall(listener.Callback, now) end
+	end
+	end
 	end)
 	end
-	return sig:Connect(callback)
+	local token = {Callback = callback, Connected = true}
+	table.insert(handlers.Listeners, token)
+	return {
+	Connected = true,
+	Disconnect = function()
+	if not token.Connected then return end
+	token.Connected = false
+	token.Callback = nil
+	local at = table.find(handlers.Listeners, token)
+	if at then table.remove(handlers.Listeners, at) end
+	end,
+	}
 	end
 	local _colorStuffSignals = {}
 	local function _registerColorStuff(obj, colprop, col, gradcol, gradrot, depthed)
@@ -88280,27 +88389,38 @@ factories["main/theme"] = function(...)
 	end
 	end
 	local _key = col .. "-" .. gradcol .. "-" .. gradrot
-	local sig = _colorStuffSignals[_key]
-	if not sig then
-	sig = Signal()
-	_colorStuffSignals[_key] = sig
-	local alreadyDeferred = false
+	local group = _colorStuffSignals[_key]
+	if not group then
+	group = {Listeners = {}, Pending = false}
+	_colorStuffSignals[_key] = group
 	local function fire()
+	group.Pending = false
 	local c, gc, gr = CurrentStyle:GetAttribute(col), CurrentStyle:GetAttribute(gradcol), CurrentStyle:GetAttribute(gradrot)
-	sig:Fire(c, gc, gr)
-	alreadyDeferred = false
+	local listeners = group.Listeners
+	for i = 1, #listeners do
+	local listener = listeners[i]
+	if listener.Update then pcall(listener.Update, c, gc, gr) end
 	end
-	local function deferFire()
-	if alreadyDeferred then return end
-	alreadyDeferred = true
+	end
+	group.Request = function()
+	if group.Pending then return end
+	group.Pending = true
 	task.defer(fire)
 	end
-	Theme.OnChanged(col, deferFire)
-	Theme.OnChanged(gradcol, deferFire)
-	Theme.OnChanged(gradrot, deferFire)
+	Theme.OnChanged(col, group.Request)
+	Theme.OnChanged(gradcol, group.Request)
+	Theme.OnChanged(gradrot, group.Request)
 	end
 	update(CurrentStyle:GetAttribute(col), CurrentStyle:GetAttribute(gradcol), CurrentStyle:GetAttribute(gradrot))
-	Util.LinkDestroyI2C(obj, sig:Connect(update))
+	local listener = {Update = update}
+	table.insert(group.Listeners, listener)
+	Util.LinkDestroyI2C(obj, {
+	Disconnect = function()
+	listener.Update = nil
+	local at = table.find(group.Listeners, listener)
+	if at then table.remove(group.Listeners, at) end
+	end,
+	})
 	end
 	function Theme.ApplyFrame(obj, options)
 	local screengui = obj:FindFirstAncestorOfClass("ScreenGui")
@@ -88692,6 +88812,20 @@ factories["main/theme"] = function(...)
 	Theme.SwooshSoundId = "rbxassetid://84368229658676"
 	Theme.SoundMuted = false
 
+	local lastThemeAttrs = {}
+	local lastThemeTick = -math.huge
+	local function pushThemeAttr(name, value)
+	if lastThemeAttrs[name] == value then return end
+	lastThemeAttrs[name] = value
+	CurrentStyle:SetAttribute(name, value)
+	end
+	-- Elapsed colours drift slowly; a 20 Hz attribute push looks identical and
+	-- keeps Full mode from rewriting every themed control each rendered frame.
+	local function ThemeTick(t)
+	if t - lastThemeTick < 0.05 then return end
+	lastThemeTick = t
+	Theme.Update(t)
+	end
 	function Theme.Update(t)
 	local low=Util.UIPerformance and Util.UIPerformance.ReducedEffects()
 	if low then t=0 end
@@ -88742,17 +88876,17 @@ factories["main/theme"] = function(...)
 	if r1 < 0 then r1 = 67 end
 	if r2 < 0 then r2 = 67 end
 	end
-	CurrentStyle:SetAttribute("OutlineColor", OutlineColor)
-	CurrentStyle:SetAttribute("BackgroundColor", BackgroundColor)
-	CurrentStyle:SetAttribute("TextColor", Theme.TextColor or Color3.new(1, 1, 1))
-	CurrentStyle:SetAttribute("GlowTransparency", low and 1 or Theme.GlowTransparency)
-	CurrentStyle:SetAttribute("GlowSize", Theme.GlowRadius)
-	CurrentStyle:SetAttribute("CornerRadius", Theme.CornerRadius)
-	CurrentStyle:SetAttribute("WindowOutlineSize", Theme.WindowOutlineSize)
-	CurrentStyle:SetAttribute("OutlineGradient", OutlineGradient)
-	CurrentStyle:SetAttribute("BackgroundGradient", BackgroundGradient)
-	CurrentStyle:SetAttribute("OutlineGradientRotation", r1)
-	CurrentStyle:SetAttribute("BackgroundGradientRotation", r2)
+	pushThemeAttr("OutlineColor", OutlineColor)
+	pushThemeAttr("BackgroundColor", BackgroundColor)
+	pushThemeAttr("TextColor", Theme.TextColor or Color3.new(1, 1, 1))
+	pushThemeAttr("GlowTransparency", low and 1 or Theme.GlowTransparency)
+	pushThemeAttr("GlowSize", Theme.GlowRadius)
+	pushThemeAttr("CornerRadius", Theme.CornerRadius)
+	pushThemeAttr("WindowOutlineSize", Theme.WindowOutlineSize)
+	pushThemeAttr("OutlineGradient", OutlineGradient)
+	pushThemeAttr("BackgroundGradient", BackgroundGradient)
+	pushThemeAttr("OutlineGradientRotation", r1)
+	pushThemeAttr("BackgroundGradientRotation", r2)
 	end
 
 	local ThemeProperties = {
@@ -88964,7 +89098,7 @@ factories["main/theme"] = function(...)
 	snd:Play()
 	end
 
-	BindToRenderStep(Theme.Update)
+	BindToRenderStep(ThemeTick)
 
 	return Theme
 end
@@ -95282,6 +95416,7 @@ factories["main/prism_shell"] = function(...)
 		local alpha = 0
 		local enter = 0
 		local blurValue, lastBlur = 0, -1
+		local lastBlurWrite = -1
 		local markerX, markerTarget = PAD, PAD
 		local lastMarkerX, lastDockY, lastBrandX, lastPillX, lastGroupAlpha = -1, -1, -1, -1, -1
 		local lastTitleStroke, lastMarkerStroke, lastBarX = -1, -1, -1
@@ -95386,7 +95521,8 @@ factories["main/prism_shell"] = function(...)
 					if not wanted and math.abs(blurValue) < 0.05 then blurValue = 0 end
 				end
 				local rounded = math.floor(blurValue * 20 + 0.5) / 20
-				if rounded ~= lastBlur then
+				if rounded ~= lastBlur and (t - lastBlurWrite >= 0.05 or (not wanted and rounded == 0)) then
+					lastBlurWrite = t
 					lastBlur = rounded
 					blur.Size = rounded
 					blur.Enabled = rounded > 0.05
