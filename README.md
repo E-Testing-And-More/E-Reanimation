@@ -1,4 +1,4 @@
-# E God/E Fred's Super Skidded Uhhhhhh/E Reanimation
+# E God/E Fred's E Reanimation
 
 Credits inside the Gui or whatever.
 
